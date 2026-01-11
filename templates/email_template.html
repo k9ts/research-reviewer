@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ subject }}</title>
+    <style>
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background-color: #f5f5f7;
+        }
+        
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #ffffff;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .header .date {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 14px;
+        }
+        
+        .header .stats {
+            margin-top: 20px;
+            display: inline-block;
+        }
+        
+        .header .stat {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            color: #fff;
+            font-size: 13px;
+            margin: 4px;
+        }
+        
+        /* Content */
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f5;
+        }
+        
+        .section-icon {
+            font-size: 24px;
+            margin-right: 12px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1a1a2e;
+        }
+        
+        /* Featured Paper Card */
+        .featured-paper {
+            background: #fafafe;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .paper-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        
+        .paper-title a {
+            color: #1a1a2e;
+            text-decoration: none;
+        }
+        
+        .paper-title a:hover {
+            color: #667eea;
+        }
+        
+        .paper-meta {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 12px;
+        }
+        
+        .paper-tag {
+            display: inline-block;
+            background: #e8e8ff;
+            color: #667eea;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 500;
+            margin-right: 6px;
+            margin-bottom: 4px;
+        }
+        
+        .paper-insight {
+            margin-top: 14px;
+            padding: 12px;
+            background: #ffffff;
+            border-radius: 8px;
+        }
+        
+        .insight-label {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #667eea;
+            margin-bottom: 4px;
+        }
+        
+        .insight-text {
+            font-size: 14px;
+            color: #444;
+        }
+        
+        .one-liner {
+            font-size: 15px;
+            color: #333;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        /* Quick Hits */
+        .quick-hit {
+            padding: 14px 0;
+            border-bottom: 1px solid #f0f0f5;
+        }
+        
+        .quick-hit:last-child {
+            border-bottom: none;
+        }
+        
+        .quick-hit-title {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        
+        .quick-hit-title a {
+            color: #1a1a2e;
+            text-decoration: none;
+        }
+        
+        .quick-hit-title a:hover {
+            color: #667eea;
+        }
+        
+        .quick-hit-summary {
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .source-badge {
+            display: inline-block;
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            font-weight: 500;
+        }
+        
+        .source-arxiv {
+            background: #b31b1b;
+            color: #fff;
+        }
+        
+        .source-huggingface {
+            background: #ffcc00;
+            color: #333;
+        }
+        
+        .source-paperswithcode {
+            background: #21cbf3;
+            color: #fff;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #1a1a2e;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        /* Responsive */
+        @media (max-width: 600px) {
+            .header { padding: 30px 20px; }
+            .content { padding: 20px; }
+            .featured-paper { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🔬 AI Research Digest</h1>
+            <div class="date">Week of {{ week_date }}</div>
+            <div class="stats">
+                <span class="stat">📄 {{ total_papers }} papers reviewed</span>
+                <span class="stat">⭐ {{ featured_count }} featured</span>
+            </div>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <!-- Featured Papers -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">🔥</span>
+                    <span class="section-title">Top Papers This Week</span>
+                </div>
+                
+                {% for summary in featured_papers %}
+                <div class="featured-paper">
+                    <div class="paper-title">
+                        <a href="{{ summary.paper.url }}" target="_blank">{{ summary.paper.title }}</a>
+                    </div>
+                    
+                    <div class="paper-meta">
+                        {% for tag in summary.topic_tags[:3] %}
+                        <span class="paper-tag">{{ tag }}</span>
+                        {% endfor %}
+                        <span class="source-badge source-{{ summary.paper.source }}">{{ summary.paper.source }}</span>
+                    </div>
+                    
+                    <div class="one-liner">{{ summary.one_liner }}</div>
+                    
+                    <div class="paper-insight">
+                        <div class="insight-label">Why It Matters</div>
+                        <div class="insight-text">{{ summary.why_it_matters }}</div>
+                    </div>
+                    
+                    <div class="paper-insight">
+                        <div class="insight-label">Key Innovation</div>
+                        <div class="insight-text">{{ summary.key_innovation }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <!-- Quick Hits -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">📚</span>
+                    <span class="section-title">Quick Hits</span>
+                </div>
+                
+                {% for paper in quick_hits %}
+                <div class="quick-hit">
+                    <div class="quick-hit-title">
+                        <a href="{{ paper.url }}" target="_blank">{{ paper.title }}</a>
+                        <span class="source-badge source-{{ paper.source }}">{{ paper.source }}</span>
+                    </div>
+                    <div class="quick-hit-summary">{{ paper.one_liner }}</div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>Generated by <strong>Research Reviewer</strong></p>
+            <p>Sources: arXiv, Hugging Face, Papers With Code</p>
+            <p style="margin-top: 15px; font-size: 11px;">
+                <a href="https://arxiv.org">arXiv</a> · 
+                <a href="https://huggingface.co/papers">HF Papers</a> · 
+                <a href="https://paperswithcode.com">Papers With Code</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

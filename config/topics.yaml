@@ -1,0 +1,112 @@
+# Research topics to track
+# These are used for filtering and categorizing papers
+
+topics:
+  generative_ai:
+    name: "Generative AI"
+    keywords:
+      - "generative"
+      - "diffusion"
+      - "text-to-image"
+      - "image generation"
+      - "video generation"
+      - "stable diffusion"
+      - "DALL-E"
+      - "Midjourney"
+      - "text-to-video"
+      - "image synthesis"
+    arxiv_categories:
+      - "cs.CV"
+      - "cs.LG"
+
+  llms:
+    name: "Large Language Models"
+    keywords:
+      - "language model"
+      - "LLM"
+      - "GPT"
+      - "transformer"
+      - "instruction tuning"
+      - "RLHF"
+      - "fine-tuning"
+      - "prompt"
+      - "chain-of-thought"
+      - "reasoning"
+      - "Gemini"
+      - "Claude"
+      - "Llama"
+    arxiv_categories:
+      - "cs.CL"
+      - "cs.LG"
+
+  agents:
+    name: "AI Agents"
+    keywords:
+      - "agent"
+      - "autonomous"
+      - "tool use"
+      - "planning"
+      - "multi-agent"
+      - "agentic"
+      - "ReAct"
+      - "function calling"
+    arxiv_categories:
+      - "cs.AI"
+      - "cs.CL"
+
+  multimodal:
+    name: "Multimodal AI"
+    keywords:
+      - "multimodal"
+      - "vision-language"
+      - "VLM"
+      - "image-text"
+      - "audio-visual"
+      - "cross-modal"
+      - "CLIP"
+      - "visual question"
+    arxiv_categories:
+      - "cs.CV"
+      - "cs.CL"
+      - "cs.MM"
+
+  reinforcement_learning:
+    name: "Reinforcement Learning"
+    keywords:
+      - "reinforcement learning"
+      - "RL"
+      - "policy"
+      - "reward"
+      - "Q-learning"
+      - "PPO"
+      - "RLHF"
+    arxiv_categories:
+      - "cs.LG"
+      - "cs.AI"
+
+  computer_vision:
+    name: "Computer Vision"
+    keywords:
+      - "object detection"
+      - "segmentation"
+      - "image classification"
+      - "3D vision"
+      - "NeRF"
+      - "scene understanding"
+      - "depth estimation"
+    arxiv_categories:
+      - "cs.CV"
+
+# arXiv categories to search
+arxiv_categories:
+  - "cs.AI"   # Artificial Intelligence
+  - "cs.LG"   # Machine Learning
+  - "cs.CL"   # Computation and Language (NLP)
+  - "cs.CV"   # Computer Vision
+  - "stat.ML" # Machine Learning (Statistics)
+
+# Number of papers to include in digest
+digest_settings:
+  top_papers: 5          # Featured papers with summaries
+  quick_hits: 15         # Brief mentions
+  days_lookback: 7       # How many days to look back
